@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../QuestBooking.Entities/QuestBooking.Entities.csproj" />
+    <ProjectReference Include="../QuestBooking.Entities.Contracts/QuestBooking.Entities.Contracts.csproj" />
+  </ItemGroup>
+</Project>

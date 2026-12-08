@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../QuestBooking.Context.Contracts/QuestBooking.Context.Contracts.csproj" />
+    <ProjectReference Include="../QuestBooking.Entities/QuestBooking.Entities.csproj" />
+    <ProjectReference Include="../QuestBooking.Entities.Contracts/QuestBooking.Entities.Contracts.csproj" />
+    <ProjectReference Include="../QuestBooking.Entities.Configurations/QuestBooking.Entities.Configurations.csproj" />
+    <ProjectReference Include="../QuestBooking.Constants/QuestBooking.Constants.csproj" />
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.1" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.4" PrivateAssets="all" />
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+</Project>

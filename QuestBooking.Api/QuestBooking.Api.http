@@ -1,0 +1,19 @@
+@QuestBooking.Api_HostAddress = http://localhost:5166
+
+GET {{QuestBooking.Api_HostAddress}}/health/ready
+Accept: application/json
+
+###
+
+GET {{QuestBooking.Api_HostAddress}}/api/v1/quests?limit=20
+Accept: application/json
+
+###
+
+GET {{QuestBooking.Api_HostAddress}}/api/v1/difficulties
+Accept: application/json
+
+###
+
+GET {{QuestBooking.Api_HostAddress}}/openapi/v1.json
+Accept: application/json

@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.1"/>
+        <PackageReference Include="Microsoft.OpenApi" Version="2.12.2"/>
+        <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.5"/>
+        <ProjectReference Include="../QuestBooking.Context/QuestBooking.Context.csproj"/>
+        <ProjectReference Include="../QuestBooking.Context.Contracts/QuestBooking.Context.Contracts.csproj"/>
+        <ProjectReference Include="../QuestBooking.Repositories/QuestBooking.Repositories.csproj"/>
+        <ProjectReference Include="../QuestBooking.Services.Contracts/QuestBooking.Services.Contracts.csproj"/>
+        <ProjectReference Include="../QuestBooking.Services/QuestBooking.Services.csproj"/>
+    </ItemGroup>
+
+</Project>
